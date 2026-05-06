@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Edit2, Trash2, Package } from 'lucide-react';
-import { Button } from './ui/Button';
+// import { Button } from './ui/Button';
 import { clsx } from 'clsx';
 
 const CATEGORY_COLORS = {
